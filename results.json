@@ -1,0 +1,173 @@
+{
+ "labels": [
+  "admiration",
+  "amusement",
+  "anger",
+  "annoyance",
+  "approval",
+  "caring",
+  "confusion",
+  "curiosity",
+  "desire",
+  "disappointment",
+  "disapproval",
+  "disgust",
+  "embarrassment",
+  "excitement",
+  "fear",
+  "gratitude",
+  "grief",
+  "joy",
+  "love",
+  "nervousness",
+  "optimism",
+  "pride",
+  "realization",
+  "relief",
+  "remorse",
+  "sadness",
+  "surprise",
+  "neutral"
+ ],
+ "C": 2.0,
+ "thresholds": [
+  0.2,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.15,
+  0.2,
+  0.15,
+  0.25,
+  0.15,
+  0.15,
+  0.2,
+  0.5,
+  0.15,
+  0.15,
+  0.15,
+  0.2,
+  0.15,
+  0.15,
+  0.15,
+  0.3
+ ],
+ "n_train": 43410,
+ "n_dev": 5426,
+ "n_test": 5427,
+ "dev_at_0.5": {
+  "micro_f1": 0.42807247325911374,
+  "macro_f1": 0.2620479189830804,
+  "precision_at_1": 0.5799852561739771,
+  "hamming": 0.03449002158917382,
+  "subset_acc": 0.292480648728345,
+  "mean_labels_pred": 0.5127165499447106
+ },
+ "dev_at_tuned": {
+  "micro_f1": 0.5547554755475548,
+  "macro_f1": 0.42865534164875996,
+  "precision_at_1": 0.5799852561739771,
+  "hamming": 0.03907113896056027,
+  "subset_acc": 0.3809436048654626,
+  "mean_labels_pred": 1.2812384813859197
+ },
+ "baseline_top3_freq": {
+  "labels": [
+   "neutral",
+   "admiration",
+   "approval"
+  ],
+  "micro_f1": 0.23370190181335693,
+  "macro_f1": 0.028102691606810386,
+  "hamming": 0.11401984785069362
+ },
+ "test_at_0.5": {
+  "micro_f1": 0.43784908553280033,
+  "macro_f1": 0.2639735490004402,
+  "precision_at_1": 0.5802469135802469,
+  "hamming": 0.033779515122798705,
+  "subset_acc": 0.3020084761378294,
+  "mean_labels_pred": 0.5163073521282476
+ },
+ "test_at_tuned": {
+  "micro_f1": 0.5555390555390556,
+  "macro_f1": 0.4242003087805985,
+  "precision_at_1": 0.5802469135802469,
+  "hamming": 0.03939298217905183,
+  "subset_acc": 0.3738713838216326,
+  "mean_labels_pred": 1.3154597383453104
+ },
+ "label_support_test": {
+  "admiration": 504,
+  "amusement": 264,
+  "anger": 198,
+  "annoyance": 320,
+  "approval": 351,
+  "caring": 135,
+  "confusion": 153,
+  "curiosity": 284,
+  "desire": 83,
+  "disappointment": 151,
+  "disapproval": 267,
+  "disgust": 123,
+  "embarrassment": 37,
+  "excitement": 103,
+  "fear": 78,
+  "gratitude": 352,
+  "grief": 6,
+  "joy": 161,
+  "love": 238,
+  "nervousness": 23,
+  "optimism": 186,
+  "pride": 16,
+  "realization": 145,
+  "relief": 11,
+  "remorse": 56,
+  "sadness": 156,
+  "surprise": 141,
+  "neutral": 1787
+ },
+ "baseline_always_neutral_precision_at_1": 0.3292795282845034,
+ "top_labels_test": [
+  {
+   "label": "neutral",
+   "support": 1787
+  },
+  {
+   "label": "admiration",
+   "support": 504
+  },
+  {
+   "label": "gratitude",
+   "support": 352
+  },
+  {
+   "label": "approval",
+   "support": 351
+  },
+  {
+   "label": "annoyance",
+   "support": 320
+  },
+  {
+   "label": "curiosity",
+   "support": 284
+  },
+  {
+   "label": "disapproval",
+   "support": 267
+  },
+  {
+   "label": "amusement",
+   "support": 264
+  }
+ ]
+}
